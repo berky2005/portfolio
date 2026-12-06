@@ -40,14 +40,14 @@
      height="200">
 
 
-    <p>Software Engineering student and aspiring web developer.</p>
+    <p class="tagline">Software Engineering student and aspiring web developer.</p>
 
 
 
 
 
     
-<button type="button"
+<button type="button" class="btn" 
 onclick="document.getElementById('hireDialog').showModal()">
     Hire me
 </button>
@@ -252,7 +252,7 @@ ctx.fillText("JavaScript", 190, 120);
 
 <section id="projects">
     <h2>Projects</h2>
-    <article>
+    <article class="card">
 
 <h3>TAN Engineering</h3>
 
@@ -265,7 +265,7 @@ ctx.fillText("JavaScript", 190, 120);
     
     </article>
 
-<article>
+<article class="card">
     <h3>Library Management System</h3>
 
 <img src="images/library.jpg"
@@ -277,7 +277,8 @@ ctx.fillText("JavaScript", 190, 120);
 
 
  </article>
- <article></article>
+
+ <article class="card">
  <h2>My First Program</h2>
  <p>My First C++ Program:</p>
 
@@ -605,8 +606,8 @@ for i in range(3):<br><br>
 
 </form>
 
-<button type="submit">Send Message</button>
-<button type="reset">Clear</button>
+<button type="submit" class="btn">Send Message</button>
+<button type="reset" class="btn btn-secondary">Clear</button>
 
 
     </main>
