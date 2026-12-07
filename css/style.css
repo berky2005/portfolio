@@ -439,7 +439,7 @@ body {
 
 .project-card {
     background-color: white;
-    padding: 25px;
+    padding: 10px;
     margin: 25px 0;
     border-radius: 12px;
     border: 1px solid #d5dde8;
@@ -486,4 +486,25 @@ opacity: 0.85;
 }
 .card:hover img {
 opacity: 1;
+}
+
+.screenshot {
+float: right;
+width: 45%;
+margin: 0 0 1.5rem 1rem ; /* space on the right and below, where the text is */
+}
+
+
+.card h3,
+.card details {
+clear: both; /* start below the floated image */
+}
+.card {
+/* overflow: auto; the card grows to wrap around its floated image */
+}
+pre {
+background-color: #22313f;
+color: #e4e9f0;
+padding: 1rem;
+overflow: auto;
 }
