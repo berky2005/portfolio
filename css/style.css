@@ -619,3 +619,19 @@ grid-template-columns: 1fr 1fr;
 column-gap: 2rem;
 row-gap: 1rem;
 }
+:root {
+--primary: #1f5fa8;
+--primary-dark: #0b2d55;
+--accent: hsl(37, 91%, 55%);
+--text: #22313f;
+--muted: #5a6b7d;
+--bg: #f4f6f9;
+--surface: white;
+--border: #d5dde8;
+--overlay: rgba(255, 255, 255, 0.88);
+--glow: #fff3dc;
+background-color: var(--surface);
+color: var(--text);
+
+--space: 1rem;
+}
